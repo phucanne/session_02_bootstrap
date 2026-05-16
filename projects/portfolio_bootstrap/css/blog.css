@@ -1,0 +1,46 @@
+/* ======================================================
+   BLOG SPECIFIC STYLES
+   ====================================================== */
+
+/* Blog card image styling */
+.card-img-top {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+/* Tag item hover effect */
+.tag-item {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.tag-item:hover {
+    background-color: var(--bs-primary) !important;
+    transform: scale(1.02);
+}
+
+/* List group item hover */
+.list-group-item {
+    transition: background-color 0.2s ease;
+    border-left: none;
+    border-right: none;
+}
+
+.list-group-item:hover {
+    background-color: #f8fafc;
+}
+
+/* Blog card title hover */
+.blog-card .card-title a:hover {
+    color: var(--bs-primary) !important;
+    text-decoration: underline;
+}
+
+/* Sidebar widget styling */
+.sticky-sidebar .card {
+    transition: all 0.2s ease;
+}
+
+.sticky-sidebar .card:hover {
+    transform: translateY(-2px);
+}

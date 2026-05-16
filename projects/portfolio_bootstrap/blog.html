@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | [THAY TÊN CỦA BẠN]</title>
+
+    <!-- Bootstrap 5.3 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="css/custom-theme.css" rel="stylesheet">
+    <link href="css/blog.css" rel="stylesheet">
+
+    <style>
+        /* Sticky sidebar - Đúng theo yêu cầu */
+        .sticky-sidebar {
+            position: sticky;
+            top: 100px;
+            z-index: 1;
+        }
+        
+        @media (max-width: 991.98px) {
+            .sticky-sidebar {
+                position: relative;
+                top: 0;
+            }
+        }
+        
+        /* Hover effect cho cards */
+        .blog-card {
+            transition: all 0.3s ease;
+        }
+        
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px -10px rgba(0, 0, 0, 0.15) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">[THAY TÊN CỦA BẠN]</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#portfolio">Dự án</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Liên hệ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== BLOG HEADER ==================== -->
+    <section class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">📝 Blog của tôi</h1>
+            <p class="lead opacity-75">Chia sẻ kiến thức, kinh nghiệm và những điều thú vị về lập trình</p>
+        </div>
+    </section>
+
+    <!-- ==================== BLOG CONTENT + SIDEBAR ==================== -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                
+                <!-- ========== MAIN CONTENT (8 columns) ========== -->
+                <div class="col-lg-8">
+                    
+                    <!-- Bài viết 1 -->
+                    <article class="card blog-card mb-5 border-0 shadow-sm">
+                        <img src="https://placehold.co/800x450?text=Bootstrap+5+Tutorial" 
+                             class="card-img-top" alt="Bootstrap 5 Tutorial" 
+                             style="height: 280px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <span class="badge bg-primary px-3 py-2">Hướng dẫn</span>
+                                <span class="badge bg-secondary px-3 py-2 ms-2">Bootstrap</span>
+                                <span class="badge bg-secondary px-3 py-2 ms-2">CSS</span>
+                            </div>
+                            <h2 class="h3 mb-3">
+                                <a href="#" class="text-dark text-decoration-none">
+                                    Học Bootstrap 5 trong 30 phút: Từ A đến Z cho người mới
+                                </a>
+                            </h2>
+                            <div class="d-flex text-muted mb-3">
+                                <small><i class="bi bi-person-circle me-1"></i> [THAY TÊN CỦA BẠN]</small>
+                                <small class="ms-3"><i class="bi bi-calendar3 me-1"></i> 16/05/2026</small>
+                                <small class="ms-3"><i class="bi bi-clock me-1"></i> 8 phút đọc</small>
+                            </div>
+                            <p class="card-text">
+                                Bootstrap 5 là framework CSS phổ biến nhất hiện nay, giúp xây dựng website responsive nhanh chóng. 
+                                Trong bài viết này, mình sẽ hướng dẫn bạn từ cài đặt, sử dụng grid system, components, 
+                                cho đến tùy biến theme. Cùng bắt đầu nhé!
+                            </p>
+                            <a href="#" class="btn btn-primary">
+                                Đọc tiếp <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Bài viết 2 -->
+                    <article class="card blog-card mb-5 border-0 shadow-sm">
+                        <img src="https://placehold.co/800x450?text=JavaScript+Tips" 
+                             class="card-img-top" alt="JavaScript Tips" 
+                             style="height: 280px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <span class="badge bg-primary px-3 py-2">Mẹo & thủ thuật</span>
+                                <span class="badge bg-secondary px-3 py-2 ms-2">JavaScript</span>
+                            </div>
+                            <h2 class="h3 mb-3">
+                                <a href="#" class="text-dark text-decoration-none">
+                                    10 mẹo JavaScript nâng cao giúp code của bạn "pro" hơn
+                                </a>
+                            </h2>
+                            <div class="d-flex text-muted mb-3">
+                                <small><i class="bi bi-person-circle me-1"></i> [THAY TÊN CỦA BẠN]</small>
+                                <small class="ms-3"><i class="bi bi-calendar3 me-1"></i> 10/05/2026</small>
+                                <small class="ms-3"><i class="bi bi-clock me-1"></i> 6 phút đọc</small>
+                            </div>
+                            <p class="card-text">
+                                JavaScript là ngôn ngữ linh hoạt và mạnh mẽ, nhưng không phải ai cũng biết hết các "thủ thuật" 
+                                hay ho. Bài viết này sẽ giới thiệu 10 mẹo JavaScript nâng cao giúp code của bạn ngắn gọn, 
+                                hiệu quả và chuyên nghiệp hơn.
+                            </p>
+                            <a href="#" class="btn btn-primary">
+                                Đọc tiếp <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Bài viết 3 -->
+                    <article class="card blog-card mb-5 border-0 shadow-sm">
+                        <img src="https://placehold.co/800x450?text=Responsive+Design" 
+                             class="card-img-top" alt="Responsive Design" 
+                             style="height: 280px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <span class="badge bg-primary px-3 py-2">Thiết kế</span>
+                                <span class="badge bg-secondary px-3 py-2 ms-2">Responsive</span>
+                                <span class="badge bg-secondary px-3 py-2 ms-2">UI/UX</span>
+                            </div>
+                            <h2 class="h3 mb-3">
+                                <a href="#" class="text-dark text-decoration-none">
+                                    Responsive Design: Bí quyết để website đẹp trên mọi thiết bị
+                                </a>
+                            </h2>
+                            <div class="d-flex text-muted mb-3">
+                                <small><i class="bi bi-person-circle me-1"></i> [THAY TÊN CỦA BẠN]</small>
+                                <small class="ms-3"><i class="bi bi-calendar3 me-1"></i> 05/05/2026</small>
+                                <small class="ms-3"><i class="bi bi-clock me-1"></i> 7 phút đọc</small>
+                            </div>
+                            <p class="card-text">
+                                Trong thời đại mobile-first, responsive design là yếu tố bắt buộc. Bài viết này chia sẻ 
+                                các nguyên tắc cốt lõi của responsive design, cách sử dụng media queries, 
+                                flexbox, grid và các công cụ hỗ trợ.
+                            </p>
+                            <a href="#" class="btn btn-primary">
+                                Đọc tiếp <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Pagination -->
+                    <nav aria-label="Blog pagination">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">« Trước</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Sau »</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <!-- ========== SIDEBAR (4 columns) - Sticky ========== -->
+                <div class="col-lg-4">
+                    <div class="sticky-sidebar">
+                        
+                        <!-- Widget 1: Search -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <h5 class="fw-bold mb-3">
+                                    <i class="bi bi-search text-primary me-2"></i>Tìm kiếm
+                                </h5>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Tìm bài viết...">
+                                    <button class="btn btn-primary" type="button">
+                                        <i class="bi bi-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Widget 2: Categories -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header bg-white border-0 pt-3">
+                                <h5 class="fw-bold mb-0">
+                                    <i class="bi bi-folder text-primary me-2"></i>Chuyên mục
+                                </h5>
+                            </div>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Lập trình Web
+                                    <span class="badge bg-primary rounded-pill">12</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    JavaScript
+                                    <span class="badge bg-primary rounded-pill">8</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    UI/UX Design
+                                    <span class="badge bg-primary rounded-pill">6</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Kinh nghiệm & Career
+                                    <span class="badge bg-primary rounded-pill">5</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Công cụ & Resources
+                                    <span class="badge bg-primary rounded-pill">9</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Widget 3: Recent Posts -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header bg-white border-0 pt-3">
+                                <h5 class="fw-bold mb-0">
+                                    <i class="bi bi-newspaper text-primary me-2"></i>Bài viết mới
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex mb-3">
+                                    <img src="https://placehold.co/70x70?text=Thumb1" 
+                                         class="rounded" width="65" height="65" style="object-fit: cover;">
+                                    <div class="ms-3">
+                                        <h6 class="mb-1">
+                                            <a href="#" class="text-dark text-decoration-none">
+                                                Học Bootstrap 5 trong 30 phút
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted"><i class="bi bi-calendar3"></i> 16/05/2026</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex mb-3">
+                                    <img src="https://placehold.co/70x70?text=Thumb2" 
+                                         class="rounded" width="65" height="65" style="object-fit: cover;">
+                                    <div class="ms-3">
+                                        <h6 class="mb-1">
+                                            <a href="#" class="text-dark text-decoration-none">
+                                                10 mẹo JavaScript nâng cao
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted"><i class="bi bi-calendar3"></i> 10/05/2026</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex">
+                                    <img src="https://placehold.co/70x70?text=Thumb3" 
+                                         class="rounded" width="65" height="65" style="object-fit: cover;">
+                                    <div class="ms-3">
+                                        <h6 class="mb-1">
+                                            <a href="#" class="text-dark text-decoration-none">
+                                                Responsive Design bí quyết
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted"><i class="bi bi-calendar3"></i> 05/05/2026</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Widget 4: Tags Cloud -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header bg-white border-0 pt-3">
+                                <h5 class="fw-bold mb-0">
+                                    <i class="bi bi-tag text-primary me-2"></i>Tags phổ biến
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">HTML5</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">CSS3</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">JavaScript</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Bootstrap</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">React</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Vue.js</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Node.js</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Git</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Figma</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Responsive</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">UI/UX</span>
+                                    <span class="badge bg-secondary px-3 py-2 tag-item">Performance</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Widget 5: Newsletter -->
+                        <div class="card border-0 bg-primary text-white">
+                            <div class="card-body p-4">
+                                <h5 class="fw-bold">
+                                    <i class="bi bi-envelope-paper me-2"></i>Đăng ký nhận tin
+                                </h5>
+                                <p class="small mt-2 opacity-75">Nhận bài viết mới nhất qua email mỗi tuần</p>
+                                <div class="input-group mt-3">
+                                    <input type="email" class="form-control" placeholder="Email của bạn">
+                                    <button class="btn btn-light" type="button">ĐK</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== COMMENT SECTION (Bài 2.3) ==================== -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    
+                    <!-- Tiêu đề comment section -->
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold text-primary">
+                            <i class="bi bi-chat-dots-fill me-2"></i>Bình luận
+                        </h2>
+                        <p class="text-muted">Cùng thảo luận về bài viết nhé!</p>
+                    </div>
+
+                    <!-- === FORM BÌNH LUẬN === -->
+                    <div class="card border-0 shadow-sm mb-5">
+                        <div class="card-header bg-white border-0 pt-4 pb-0">
+                            <h5 class="fw-bold mb-0">
+                                <i class="bi bi-pencil-square text-primary me-2"></i>Để lại bình luận
+                            </h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <form id="commentForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label fw-semibold">
+                                            <i class="bi bi-person-circle me-1 text-primary"></i>Họ và tên
+                                        </label>
+                                        <input type="text" class="form-control" id="name" placeholder="Nguyễn Văn A" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label fw-semibold">
+                                            <i class="bi bi-envelope-fill me-1 text-primary"></i>Email
+                                        </label>
+                                        <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="comment" class="form-label fw-semibold">
+                                            <i class="bi bi-chat-text-fill me-1 text-primary"></i>Nội dung
+                                        </label>
+                                        <textarea class="form-control" id="comment" rows="4" placeholder="Chia sẻ suy nghĩ của bạn..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary px-4 py-2">
+                                            <i class="bi bi-send-fill me-2"></i>Gửi bình luận
+                                        </button>
+                                        <small class="text-muted ms-3">
+                                            <i class="bi bi-shield-check"></i> Email của bạn sẽ không được công khai
+                                        </small>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- === DANH SÁCH BÌNH LUẬN === -->
+                    <div class="comments-section">
+                        <div class="d-flex align-items-center justify-content-between mb-4">
+                            <h4 class="fw-bold mb-0">
+                                <i class="bi bi-chat-left-text-fill text-primary me-2"></i>
+                                Bình luận 
+                                <span class="badge bg-primary rounded-pill ms-2" id="commentCount">4</span>
+                            </h4>
+                        </div>
+
+                        <!-- Bình luận 1 (có reply) -->
+                        <div class="card border-0 shadow-sm mb-4 comment-card">
+                            <div class="card-body">
+                                <div class="d-flex gap-3">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" 
+                                         class="rounded-circle comment-avatar" alt="Avatar" style="width: 50px; height: 50px; object-fit: cover;">
+                                    <div class="flex-grow-1">
+                                        <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                                            <h6 class="mb-0 fw-bold">Nguyễn Minh Tuấn</h6>
+                                            <small class="text-muted"><i class="bi bi-clock me-1"></i> 2 giờ trước</small>
+                                        </div>
+                                        <p class="mb-2 text-secondary">Bài viết rất hay và hữu ích! Cảm ơn tác giả đã chia sẻ.</p>
+                                        <div class="d-flex gap-3 mt-2">
+                                            <button class="btn btn-sm btn-reply">
+                                                <i class="bi bi-reply-fill me-1"></i> Trả lời
+                                            </button>
+                                            <button class="btn btn-sm btn-like text-muted">
+                                                <i class="bi bi-hand-thumbs-up"></i> <span class="like-count ms-1">12</span>
+                                            </button>
+                                        </div>
+
+                                        <!-- Reply 1.1 -->
+                                        <div class="comment-reply mt-3 pt-2" style="border-left: 3px solid var(--bs-primary); padding-left: 1.5rem;">
+                                            <div class="d-flex gap-3">
+                                                <img src="https://randomuser.me/api/portraits/women/68.jpg" 
+                                                     class="rounded-circle" alt="Avatar" style="width: 40px; height: 40px; object-fit: cover;">
+                                                <div class="flex-grow-1">
+                                                    <div class="d-flex flex-wrap justify-content-between align-items-center mb-1">
+                                                        <h6 class="mb-0 fw-semibold text-primary">[TÊN BẠN] (Tác giả)</h6>
+                                                        <small class="text-muted"><i class="bi bi-clock me-1"></i> 1 giờ trước</small>
+                                                    </div>
+                                                    <p class="mb-1 small">Cảm ơn bạn! Rất vui vì bài viết có ích. 🚀</p>
+                                                    <button class="btn btn-sm btn-reply mt-1">
+                                                        <i class="bi bi-reply-fill me-1"></i> Trả lời
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bình luận 2 -->
+                        <div class="card border-0 shadow-sm mb-4 comment-card">
+                            <div class="card-body">
+                                <div class="d-flex gap-3">
+                                    <img src="https://randomuser.me/api/portraits/women/45.jpg" 
+                                         class="rounded-circle comment-avatar" alt="Avatar" style="width: 50px; height: 50px; object-fit: cover;">
+                                    <div class="flex-grow-1">
+                                        <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                                            <h6 class="mb-0 fw-bold">Trần Thị Lan Anh</h6>
+                                            <small class="text-muted"><i class="bi bi-clock me-1"></i> 5 giờ trước</small>
+                                        </div>
+                                        <p class="mb-2 text-secondary">Cho mình hỏi thêm về responsive breakpoints trong Bootstrap 5?</p>
+                                        <div class="d-flex gap-3 mt-2">
+                                            <button class="btn btn-sm btn-reply">
+                                                <i class="bi bi-reply-fill me-1"></i> Trả lời
+                                            </button>
+                                            <button class="btn btn-sm btn-like text-muted">
+                                                <i class="bi bi-hand-thumbs-up"></i> <span class="like-count ms-1">8</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bình luận 3 -->
+                        <div class="card border-0 shadow-sm mb-4 comment-card">
+                            <div class="card-body">
+                                <div class="d-flex gap-3">
+                                    <img src="https://randomuser.me/api/portraits/men/75.jpg" 
+                                         class="rounded-circle comment-avatar" alt="Avatar" style="width: 50px; height: 50px; object-fit: cover;">
+                                    <div class="flex-grow-1">
+                                        <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                                            <h6 class="mb-0 fw-bold">Phạm Hoàng Nam</h6>
+                                            <small class="text-muted"><i class="bi bi-clock me-1"></i> 1 ngày trước</small>
+                                        </div>
+                                        <p class="mb-2 text-secondary">Mong có thêm bài viết về Bootstrap customization và dark mode!</p>
+                                        <div class="d-flex gap-3 mt-2">
+                                            <button class="btn btn-sm btn-reply">
+                                                <i class="bi bi-reply-fill me-1"></i> Trả lời
+                                            </button>
+                                            <button class="btn btn-sm btn-like text-muted">
+                                                <i class="bi bi-hand-thumbs-up"></i> <span class="like-count ms-1">5</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Nút tải thêm -->
+                        <div class="text-center mt-4">
+                            <button class="btn btn-outline-primary rounded-pill px-4 py-2" id="loadMoreBtn">
+                                <i class="bi bi-arrow-repeat me-2"></i>Tải thêm bình luận
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        /* Comment section styles */
+        .comment-avatar {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+        }
+        .btn-reply {
+            color: var(--bs-primary, #14b8a6);
+            font-size: 0.85rem;
+            background: none;
+            border: none;
+            transition: all 0.2s ease;
+        }
+        .btn-reply:hover {
+            color: var(--bs-primary-hover, #0d9488);
+            background-color: #f1f5f9;
+        }
+        .btn-like {
+            transition: all 0.2s ease;
+        }
+        .btn-like:hover {
+            color: var(--bs-primary, #14b8a6);
+        }
+        .comment-card {
+            transition: all 0.2s ease;
+        }
+        .comment-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+        }
+        @media (max-width: 576px) {
+            .comment-avatar { width: 40px; height: 40px; }
+        }
+    </style>
+
+    <script>
+        // Comment Form Handler
+        const commentForm = document.getElementById('commentForm');
+        if (commentForm) {
+            commentForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const comment = document.getElementById('comment').value;
+                
+                if (name && email && comment) {
+                    alert(`Cảm ơn ${name}! Bình luận của bạn đã được gửi và đang chờ duyệt.`);
+                    commentForm.reset();
+                    const countSpan = document.getElementById('commentCount');
+                    if (countSpan) {
+                        let current = parseInt(countSpan.innerText);
+                        countSpan.innerText = current + 1;
+                    }
+                } else {
+                    alert('Vui lòng điền đầy đủ thông tin (Họ tên, Email, Nội dung).');
+                }
+            });
+        }
+
+        // Reply buttons
+        document.querySelectorAll('.btn-reply').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('💬 Tính năng trả lời bình luận đang phát triển!');
+            });
+        });
+
+        // Like buttons
+        document.querySelectorAll('.btn-like').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const likeSpan = this.querySelector('.like-count');
+                if (likeSpan) {
+                    let current = parseInt(likeSpan.innerText);
+                    likeSpan.innerText = current + 1;
+                    this.style.color = '#14b8a6';
+                }
+            });
+        });
+
+        // Load more button
+        document.getElementById('loadMoreBtn')?.addEventListener('click', function() {
+            alert('📝 Đã tải thêm 2 bình luận (Demo)');
+        });
+    </script>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-0">© 2025 [THAY TÊN CỦA BẠN]. All Rights Reserved.</p>
+            <div class="mt-2">
+                <a href="index.html" class="text-white-50 text-decoration-none me-3">Trang chủ</a>
+                <a href="blog.html" class="text-white-50 text-decoration-none me-3">Blog</a>
+                <a href="#" class="text-white-50 text-decoration-none">Liên hệ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

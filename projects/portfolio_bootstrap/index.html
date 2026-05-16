@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | [THAY TÊN CỦA BẠN]</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/custom-theme.css" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+            .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.2) !important;
+        }
+        .social-icon {
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        .social-icon:hover {
+            transform: translateY(-3px);
+            color: var(--bs-primary) !important;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-primary" href="#">
+               Nguyễn Vũ Phúc An
+            </a>
+            <button class="navbar-toggler" type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Kỹ năng</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Dự án</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Liên hệ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="min-vh-100 d-flex align-items-center justify-content-center text-center text-white"
+             style="background: linear-gradient(135deg, var(--bs-primary) 0%, #0d9488 100%);">
+        <div class="container">
+            <h1 class="display-2 fw-bold mb-3 animate__animated animate__fadeInUp">
+                Xin chào, tôi là <span class="text-warning">Nguyễn Vũ Phúc An</span>
+            </h1>
+            <p class="lead mb-4 opacity-75 fs-3">
+                <i class="bi bi-code-slash me-2"></i>Frontend Developer 
+                | <i class="bi bi-palette ms-2 me-2"></i>UI/UX Enthusiast 
+                | <i class="bi bi-lightbulb ms-2 me-2"></i>Problem Solver
+            </p>
+            <div class="d-flex gap-3 justify-content-center">
+                <a href="#portfolio" class="btn btn-light btn-lg px-5 py-3 fw-semibold">
+                    <i class="bi bi-grid-3x3-gap-fill me-2"></i>Xem dự án
+                </a>
+                <a href="#contact" class="btn btn-outline-light btn-lg px-5 py-3 fw-semibold">
+                    <i class="bi bi-envelope-fill me-2"></i>Liên hệ ngay
+                </a>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">
+                <i class="bi bi-person-circle me-2 text-primary"></i>Về tôi
+            </h2>
+            <div class="row align-items-center g-5">
+                <!-- Avatar -->
+                <div class="col-lg-5 text-center">
+                    <div class="position-relative d-inline-block">
+                        <img src="https://placehold.co/400x400?text=AVATAR" 
+                             class="rounded-circle img-fluid shadow-lg" 
+                             alt="Avatar của Nguyễn Vũ Phúc An" 
+                             style="width: 300px; height: 300px; object-fit: cover; border: 5px solid var(--bs-primary);">
+                        <div class="position-absolute bottom-0 end-0 bg-primary rounded-circle p-2">
+                            <i class="bi bi-camera-fill text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="mb-3">Xin chào! </h3>
+                    <p class="lead">
+                        Tôi là <strong class="text-primary">Nguyễn Vũ Phúc An</strong>, 
+                        một lập trình viên front-end với niềm đam mê xây dựng những trải nghiệm web đẹp và mượt mà.
+                    </p>
+                    <p>
+                        Tôi có <strong>3+ năm kinh nghiệm</strong> trong lĩnh vực phát triển web, 
+                        từng tham gia xây dựng nhiều dự án từ nhỏ đến lớn. Tôi luôn cập nhật 
+                        công nghệ mới và áp dụng chúng vào dự án thực tế để tạo ra sản phẩm chất lượng.
+                    </p>
+                    <div class="row mt-4 g-3">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-calendar-check fs-4 text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted">Ngày sinh</small>
+                                    <p class="mb-0 fw-semibold">01/01/2004</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-geo-alt fs-4 text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted">Địa chỉ</small>
+                                    <p class="mb-0 fw-semibold">Hà Nội, Việt Nam</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-envelope fs-4 text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted">Email</small>
+                                    <p class="mb-0 fw-semibold">[email_cua_ban]@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-phone fs-4 text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted">Điện thoại</small>
+                                    <p class="mb-0 fw-semibold">+84 123 456 789</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-2">
+                        <a href="#" class="text-dark me-3 fs-3 social-icon"><i class="bi bi-github"></i></a>
+                        <a href="#" class="text-dark me-3 fs-3 social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-dark me-3 fs-3 social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-dark me-3 fs-3 social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">
+                <i class="bi bi-stars me-2 text-primary"></i>Kỹ năng chuyên môn
+            </h2>
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <h4 class="mb-4"><i class="bi bi-laptop-code me-2 text-primary"></i>Technical Skills</h4>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="fw-semibold">HTML5 / CSS3 / Bootstrap</span>
+                            <span class="text-primary fw-bold">90%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="fw-semibold">JavaScript / jQuery</span>
+                            <span class="text-primary fw-bold">85%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="fw-semibold">React.js / Next.js</span>
+                            <span class="text-primary fw-bold">75%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h4 class="mb-4"><i class="bi bi-tools me-2 text-primary"></i>Tools & Soft Skills</h4>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="fw-semibold">Git / GitHub</span>
+                            <span class="text-primary fw-bold">85%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="fw-semibold">Figma / Adobe XD</span>
+                            <span class="text-primary fw-bold">70%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="fw-semibold">Teamwork / Communication</span>
+                            <span class="text-primary fw-bold">90%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">
+                <i class="bi bi-briefcase-fill me-2 text-primary"></i>Dự án tiêu biểu
+            </h2>
+            
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <img src="https://placehold.co/600x400?text=Project+1" 
+                             class="card-img-top" alt="Dự án 1" 
+                             style="height: 220px; object-fit: cover;">
+                        <div class="card-body">
+                            <div class="mb-2">
+                                <span class="badge bg-primary">Web App</span>
+                                <span class="badge bg-secondary">React</span>
+                            </div>
+                            <h5 class="card-title fw-bold mt-2">E-commerce Website</h5>
+                            <p class="card-text text-muted">
+                                Website bán hàng trực tuyến với đầy đủ tính năng: giỏ hàng, thanh toán, quản lý sản phẩm.
+                            </p>
+                            <div class="d-flex gap-2 mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-github"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-box-arrow-up-right"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <img src="https://placehold.co/600x400?text=Project+2" 
+                             class="card-img-top" alt="Dự án 2"
+                             style="height: 220px; object-fit: cover;">
+                        <div class="card-body">
+                            <div class="mb-2">
+                                <span class="badge bg-primary">Portfolio</span>
+                                <span class="badge bg-secondary">Bootstrap</span>
+                            </div>
+                            <h5 class="card-title fw-bold mt-2">Portfolio Website</h5>
+                            <p class="card-text text-muted">
+                                Portfolio cá nhân responsive, sử dụng Bootstrap 5 và custom theme.
+                            </p>
+                            <div class="d-flex gap-2 mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-github"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-box-arrow-up-right"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <img src="https://placehold.co/600x400?text=Project+3" 
+                             class="card-img-top" alt="Dự án 3"
+                             style="height: 220px; object-fit: cover;">
+                        <div class="card-body">
+                            <div class="mb-2">
+                                <span class="badge bg-primary">Mobile App</span>
+                                <span class="badge bg-secondary">React Native</span>
+                            </div>
+                            <h5 class="card-title fw-bold mt-2">Weather App</h5>
+                            <p class="card-text text-muted">
+                                Ứng dụng thời tiết real-time, tích hợp API và giao diện thân thiện.
+                            </p>
+                            <div class="d-flex gap-2 mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-github"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-box-arrow-up-right"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Xem thêm button -->
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary btn-lg px-5">
+                    <i class="bi bi-plus-circle me-2"></i>Xem tất cả dự án
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">
+                <i class="bi bi-chat-dots-fill me-2 text-primary"></i>Liên hệ với tôi
+            </h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-5">
+                            <form id="contactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label fw-semibold">
+                                            <i class="bi bi-person-fill me-1 text-primary"></i>Họ và tên
+                                        </label>
+                                        <input type="text" class="form-control" id="name" placeholder="Nguyễn Văn A" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label fw-semibold">
+                                            <i class="bi bi-envelope-fill me-1 text-primary"></i>Email
+                                        </label>
+                                        <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="subject" class="form-label fw-semibold">
+                                            <i class="bi bi-tag-fill me-1 text-primary"></i>Chủ đề
+                                        </label>
+                                        <input type="text" class="form-control" id="subject" placeholder="Chủ đề liên hệ">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label fw-semibold">
+                                            <i class="bi bi-chat-text-fill me-1 text-primary"></i>Lời nhắn
+                                        </label>
+                                        <textarea class="form-control" id="message" rows="5" placeholder="Nội dung tin nhắn..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                                            <i class="bi bi-send-fill me-2"></i>Gửi tin nhắn
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <h4 class="fw-bold mb-3">[THAY TÊN CỦA BẠN]</h4>
+                    <p class="text-muted">Xây dựng trải nghiệm web chất lượng cao với đam mê và sự sáng tạo.</p>
+                </div>
+                <div class="col-md-3 text-center text-md-start">
+                    <h5 class="mb-3">Liên kết nhanh</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-muted text-decoration-none">Trang chủ</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none">Giới thiệu</a></li>
+                        <li><a href="#skills" class="text-muted text-decoration-none">Kỹ năng</a></li>
+                        <li><a href="#portfolio" class="text-muted text-decoration-none">Dự án</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 text-center text-md-start">
+                    <h5 class="mb-3">Kết nối</h5>
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+                        <a href="#" class="text-muted fs-4"><i class="bi bi-github"></i></a>
+                        <a href="#" class="text-muted fs-4"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-muted fs-4"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center text-muted">
+                <small>© 2025 Nguyễn Vũ Phúc An . All Rights Reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

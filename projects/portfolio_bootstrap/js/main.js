@@ -122,4 +122,4 @@ console.log('✅ Portfolio Bootstrap 5 - Đã sẵn sàng!');
 console.log('📋 Bài 2.1: Bootstrap Conversion');
 console.log('📋 Bài 2.2: Blog Layout + Sidebar');
 console.log('📋 Bài 2.3: Comment Section UI');
-console.log('📋 Bài 2.4: Customize Bootstrap Theme');
+console.log('📋 Bài 2.4: Customize Bootstrap Theme');" " 

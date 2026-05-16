@@ -1,0 +1,79 @@
+/* ======================================================
+   COMMENT SECTION STYLES
+   ====================================================== */
+
+/* Avatar styling */
+.comment-avatar {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.reply-avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+/* Threaded comment - Nested reply styling */
+.comment-reply {
+    border-left: 3px solid var(--bs-primary, #14b8a6);
+    padding-left: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* Reply button styling */
+.btn-reply {
+    color: var(--bs-primary, #14b8a6);
+    font-size: 0.85rem;
+    background: none;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-reply:hover {
+    color: var(--bs-primary-hover, #0d9488);
+    background-color: #f1f5f9;
+}
+
+/* Comment card hover */
+.comment-card {
+    transition: all 0.2s ease;
+}
+
+.comment-card:hover {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .comment-avatar {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .reply-avatar {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .comment-reply {
+        padding-left: 0.75rem;
+    }
+}
+
+/* Timestamp styling */
+.comment-time {
+    font-size: 0.75rem;
+}
+
+/* Like button */
+.btn-like {
+    color: #6c757d;
+    transition: all 0.2s ease;
+}
+
+.btn-like:hover {
+    color: var(--bs-primary);
+}

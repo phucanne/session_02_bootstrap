@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Session 2 — Bootstrap 5
 🎯 Mục tiêu
 Chuyển đổi Portfolio từ HTML/CSS thuần sang Bootstrap 5
@@ -183,3 +184,6 @@ Column not working
 <div class="row">
     <div class="col-md-4"></div>
 </div>
+=======
+# session_02_bootstrap
+>>>>>>> 6eb440316129a7416ca97c5836c4743bb7e12fe9
